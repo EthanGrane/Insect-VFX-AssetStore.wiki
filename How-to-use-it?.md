@@ -1,5 +1,4 @@
 # Step by step
-## Setup the script
 La primera cosa que hay que hacer es localizar el script _InsectEmmiter.cs_ en la resolucion del proyecto, la ruta del script es _Insect_VFX\InsectEmmiter.cs_
 <br>
 ![image](https://github.com/user-attachments/assets/89fcdf5c-2bac-499b-b220-e4642a2a2f79)
@@ -16,13 +15,13 @@ La caja que se muestra es la zona de la simulacion y la caja azul mostrada es la
 ![image](https://github.com/user-attachments/assets/2c011dfe-17dc-47cc-ad81-1d827085a2b8)
 <br>
 <br>
-* Number of Emmission: Es la cantidad de emisiones que se van a simular.
-* Emmission Object: Es el objeto que se va a emitir.
-* Simulation Range: Es la distancia de lado a lado en la que las emisiones podran moverse.
-* Simulation Height: Es la altura que tendra la simulacion.
-* Settings Preset: Son las configuraciones predeterminadas que el desarrollador ha predefinido para la demo.
-* Move Speed: Es la velocidad que las entidades alcanzaran hasta su objetivo.
-* Rotation Speed: Es la velocidad que las entidades giraran hasta el proximo punto en su ruta. (una velocidad muy baja puede causar que nunca lleguen a su zona y orbiten en un centro)
+* **Number of Emmission:** Es la cantidad de emisiones que se van a simular.
+* **Emmission Object:** Es el objeto que se va a emitir.
+* **Simulation Range:** Es la distancia de lado a lado en la que las emisiones podran moverse.
+* **Simulation Height:** Es la altura que tendra la simulacion.
+* **Settings Preset:** Son las configuraciones predeterminadas que el desarrollador ha predefinido para la demo.
+* **Move Speed:** Es la velocidad que las entidades alcanzaran hasta su objetivo.
+* **Rotation Speed:** Es la velocidad que las entidades giraran hasta el proximo punto en su ruta. (una velocidad muy baja puede causar que nunca lleguen a su zona y orbiten en un centro)
 * Puase Time: Es el tiempo maximo que puede una entidad esperar una vez completa la ruta, el timepo se calcula aleatoriamente y este es un limite que se establece.
 * Surface Layermask: Es la mascara que usara el buscador de caminos para esquivar obstaculos.
 * Path Steps: es la calidad que tendra el buscador de caminos.
