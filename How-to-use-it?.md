@@ -31,5 +31,6 @@ La caja que se muestra es la zona de la simulacion y la caja azul mostrada es la
 <br>
 Le asignamos 
 <br>
+
 ![image](https://github.com/user-attachments/assets/d06881df-6b7b-4dd2-af91-996b8c631501)
 ![Doc_Gif_1](https://github.com/user-attachments/assets/c54b5fe7-53a7-49c1-a6a2-1b40416bd0ae)
