@@ -1,3 +1,5 @@
+# How to use it?
+
 The first thing to do is locate the script `_InsectEmmiter.cs` in the project directory, following this path: `Insect_VFX\InsectEmmiter.cs`
 
 <br>
