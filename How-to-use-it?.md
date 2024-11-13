@@ -1,4 +1,3 @@
-# Step by step
 La primera cosa que hay que hacer es localizar el script _InsectEmmiter.cs_ en la resolucion del proyecto, la ruta del script es _Insect_VFX\InsectEmmiter.cs_
 <br>
 ![image](https://github.com/user-attachments/assets/89fcdf5c-2bac-499b-b220-e4642a2a2f79)
