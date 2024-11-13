@@ -50,6 +50,5 @@ To test a simple simulation, place a surface on which the entities can land.
 
 <br>
 
-![image](https://github.com/user-attachments/assets/d06881df-6b7b-4dd2-af91-996b8c631501)
-
+![image](https://github.com/user-attachments/assets/6aed6822-15df-48a0-9f4c-2d03eea95bcd)
 ![Doc_Gif_1](https://github.com/user-attachments/assets/c54b5fe7-53a7-49c1-a6a2-1b40416bd0ae)
